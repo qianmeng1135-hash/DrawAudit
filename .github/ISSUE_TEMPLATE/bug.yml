@@ -1,0 +1,26 @@
+name: 报告错误
+description: 提交可复现的解析、计算或显示异常
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: 请使用合成样例。安全问题请先阅读 SECURITY.md。公开内容请移除个人路径、业务资料和凭证。
+  - type: input
+    id: versions
+    attributes:
+      label: 工具版本、Python 版本和操作系统
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: 最小复现步骤
+      description: 说明命令与公开样例，或提供一至三行独立合成的数据。
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: 预期结果、实际结果和依据
+    validations:
+      required: true

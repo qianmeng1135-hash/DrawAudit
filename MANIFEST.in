@@ -1,0 +1,11 @@
+include LICENSE README.md CONTRIBUTING.md SECURITY.md CHANGELOG.md AGENTS.md
+include Start-Windows.cmd start.py
+recursive-include docs *.md *.png
+include examples/events.csv
+include examples/v15/src/draws.csv
+include examples/v15/回测结果/03_synthetic.csv
+include examples/v15/回测结果/27_synthetic.csv
+include examples/v15/回测结果/28_synthetic.csv
+include examples/v15/回测结果/30_synthetic.csv
+include scripts/example_events.py
+recursive-include tests *.py

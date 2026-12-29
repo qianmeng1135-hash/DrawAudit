@@ -1,0 +1,17 @@
+name: 建议改进
+description: 描述需要解决的历史审计问题
+title: "[Idea] "
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: 希望验证什么
+      description: 请说明真实需求，无需上传原始记录。
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: 如何用合成数据判断改进是否有效
+    validations:
+      required: true

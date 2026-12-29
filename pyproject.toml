@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "drawaudit"
+dynamic = ["version"]
+description = "Offline, reproducible paired audits of time-stamped probability forecasts and historical CSV exports."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = []
+keywords = ["calibration", "probability", "forecast-evaluation", "backtesting", "data-validation"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Operating System :: OS Independent",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+    "Natural Language :: Chinese (Simplified)",
+]
+
+[project.scripts]
+drawaudit = "drawaudit.__main__:main"
+
+[tool.setuptools]
+packages = ["drawaudit"]
+include-package-data = false
+
+[tool.setuptools.dynamic]
+version = {attr = "drawaudit.__version__"}
+
+[tool.setuptools.package-data]
+drawaudit = ["view.html", "view.css", "view.js"]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 105
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "B", "UP", "SIM", "RUF100"]
